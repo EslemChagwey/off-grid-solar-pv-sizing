@@ -1,0 +1,7 @@
+appliance,power_w,hours_per_day,energy_wh_per_day
+Refrigerator,600,24,14400
+Air conditioner,1500,5,7500
+Washing machine,550,1,550
+TV,150,4,600
+Laptop,70,5,350
+Lighting,100,3,300
